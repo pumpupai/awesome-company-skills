@@ -80,6 +80,7 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [PLG Sales Integration](https://github.com/RefoundAI/lenny-skills/tree/main/skills/plg-sales-integration) | Adds a sales team to a self-serve product to win enterprise deals | [Refound AI](https://github.com/RefoundAI) |
 | [Enterprise Sales Motion](https://github.com/RefoundAI/lenny-skills/tree/main/skills/enterprise-sales-motion) | Founder-led discovery, procurement and building an enterprise sales process | [Refound AI](https://github.com/RefoundAI) |
 | [Founder-Led Sales](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/13-founder-led-sales) | First sales conversations, demos, objections and closing | [AIDevGTM](https://github.com/AIDevGTM) |
+| [FairValid Email Verification](https://github.com/moonlitnayeem/fairvalid-ai/tree/40cac2883dc74f50f7bc8562b380782c4c6a4379/skills/email-verification) | Verifies user-provided email addresses and reads verification-job results and credits through FairValid’s authenticated hosted MCP service | [FairValid](https://github.com/moonlitnayeem/fairvalid-ai) |
 
 ## Product
 
